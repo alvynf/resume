@@ -1481,6 +1481,113 @@ code, pre {
 }
 
 /* ==========================================================================
+   13B. WELCOME POPUP DIALOG (SELAMAT DATANG)
+   ========================================================================== */
+.welcome-modal {
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  max-width: 540px;
+  width: min(92%, 540px);
+  max-height: calc(100vh - 2rem);
+  margin: auto;
+  padding: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 30px -5px var(--accent-glow);
+}
+
+.welcome-modal::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+}
+
+.welcome-modal[open] {
+  animation: welcomeModalIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.welcome-modal::backdrop {
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+@keyframes welcomeModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.welcome-modal-header {
+  padding: 1rem 1.5rem;
+  background: #141E2E;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.welcome-modal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.825rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.welcome-modal-body {
+  padding: 2rem 1.75rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.welcome-modal-icon {
+  margin-bottom: 1.25rem;
+}
+
+.welcome-modal-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.85rem;
+}
+
+.welcome-modal-desc {
+  color: var(--text-secondary);
+  font-size: 0.975rem;
+  line-height: 1.7;
+  margin-bottom: 1.75rem;
+}
+
+.welcome-modal-footer {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.welcome-modal-btn:focus-visible,
+.welcome-modal .modal-close-btn:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
    14. PANDUAN TAMPILAN ANTAR DEVICE (RESPONSIVE UI/UX)
    Berdasarkan Bagian 5 portoAlvi.md
    ========================================================================== */
@@ -1661,5 +1768,21 @@ code, pre {
   .contact-info-card,
   .contact-form-card {
     padding: 1.5rem;
+  }
+
+  .welcome-modal-header {
+    padding: 0.875rem 1.25rem;
+  }
+
+  .welcome-modal-body {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .welcome-modal-title {
+    font-size: 1.25rem;
+  }
+
+  .welcome-modal-desc {
+    font-size: 0.925rem;
   }
 }
