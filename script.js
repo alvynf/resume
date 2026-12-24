@@ -1,15 +1,14 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // 1. Mobile Hamburger Menu
+    // 1. Mobile Nav Toggle
     const navToggle = document.getElementById('navToggle');
     const navMenu = document.getElementById('navMenu');
     const navLinks = document.querySelectorAll('.nav-link');
 
     if (navToggle && navMenu) {
         navToggle.addEventListener('click', () => {
-            const isOpen = navMenu.classList.toggle('open');
-            navToggle.setAttribute('aria-expanded', isOpen);
+            const open = navMenu.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', open);
         });
-
         navLinks.forEach((link) => {
             link.addEventListener('click', () => {
                 navMenu.classList.remove('open');
@@ -23,103 +22,69 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', () => {
         let current = 'hero';
         sections.forEach((sec) => {
-            if (window.scrollY >= sec.offsetTop - 140) {
-                current = sec.id;
-            }
+            if (window.scrollY >= sec.offsetTop - 150) current = sec.id;
         });
         navLinks.forEach((link) => {
             link.classList.toggle('active', link.getAttribute('href') === `#${current}`);
         });
     });
 
-    // 3. Modal Arsip Sertifikat (Mendukung 1 atau Lebih Gambar) + Zoom
-    const certModal = document.getElementById('certModal');
-    const certClose = document.getElementById('certModalClose');
-    const certTitle = document.getElementById('certModalTitle');
-    const certMeta = document.getElementById('certModalMeta');
-    const certDesc = document.getElementById('certModalDesc');
-    const certImageWrap = document.getElementById('certImageWrap');
-    const certPendingBox = document.getElementById('certPendingBox');
-    const folderBtns = document.querySelectorAll('.folder-btn');
+    // 3. Portfolio Tabs + Teaser Folder Shortcuts
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+    const teaserFolders = document.querySelectorAll('.teaser-folder');
 
-    folderBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-            const title = btn.dataset.title || '';
-            const meta = btn.dataset.meta || '';
-            const desc = btn.dataset.desc || '';
-            const status = btn.dataset.status || 'ready';
-            const rawImgs = btn.dataset.imgs || btn.dataset.img || '';
-            const imgList = rawImgs.split(',').map((s) => s.trim()).filter(Boolean);
+    const activateTab = (tabName) => {
+        tabBtns.forEach((btn) => {
+            const active = btn.dataset.tab === tabName;
+            btn.classList.toggle('active', active);
+            btn.setAttribute('aria-selected', active);
+        });
+        tabPanels.forEach((panel) => {
+            const active = panel.id === `panel-${tabName}`;
+            panel.classList.toggle('active', active);
+            panel.hidden = !active;
+        });
+    };
 
-            certTitle.textContent = title;
-            certMeta.textContent = meta;
-            certDesc.textContent = desc;
-            certImageWrap.innerHTML = '';
+    tabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+    });
 
-            if (status === 'pending' || imgList.length === 0) {
-                certImageWrap.hidden = true;
-                certPendingBox.hidden = false;
-            } else {
-                certImageWrap.hidden = false;
-                certPendingBox.hidden = true;
-
-                imgList.forEach((src, idx) => {
-                    const item = document.createElement('div');
-                    item.className = 'cert-image-item';
-
-                    const img = document.createElement('img');
-                    img.src = src;
-                    img.alt = imgList.length > 1 ? `Scan ${title} (${idx + 1})` : `Scan ${title}`;
-                    img.className = 'cert-image';
-
-                    const zoomBtn = document.createElement('button');
-                    zoomBtn.type = 'button';
-                    zoomBtn.className = 'btn btn-outline btn-sm';
-                    zoomBtn.textContent = imgList.length > 1 ? `Perbesar Berkas ${idx + 1}` : 'Perbesar Gambar';
-
-                    const toggleZoom = () => {
-                        const isZoomed = img.classList.toggle('zoomed');
-                        zoomBtn.textContent = isZoomed
-                            ? (imgList.length > 1 ? `Perkecil Berkas ${idx + 1}` : 'Perkecil Gambar')
-                            : (imgList.length > 1 ? `Perbesar Berkas ${idx + 1}` : 'Perbesar Gambar');
-                    };
-
-                    zoomBtn.addEventListener('click', toggleZoom);
-                    img.addEventListener('click', toggleZoom);
-
-                    item.appendChild(img);
-                    item.appendChild(zoomBtn);
-                    certImageWrap.appendChild(item);
-                });
-            }
-
-            if (typeof certModal.showModal === 'function') {
-                certModal.showModal();
-            } else {
-                certModal.setAttribute('open', '');
-            }
+    teaserFolders.forEach((folder) => {
+        folder.addEventListener('click', () => {
+            const target = folder.dataset.targetTab;
+            if (target) activateTab(target);
+            document.getElementById('portfolio')?.scrollIntoView({ behavior: 'smooth' });
         });
     });
 
-    const closeCertModal = () => {
-        if (typeof certModal.close === 'function') {
-            certModal.close();
-        } else {
-            certModal.removeAttribute('open');
-        }
+    // 4. Fullscreen Certificate Modal
+    const certModal = document.getElementById('certModal');
+    const certClose = document.getElementById('certModalClose');
+    const certImg = document.getElementById('certModalImg');
+    const certTitle = document.getElementById('certModalTitle');
+    const certMeta = document.getElementById('certModalMeta');
+    const certCards = document.querySelectorAll('.cert-card[data-status="ready"]');
+
+    certCards.forEach((card) => {
+        card.addEventListener('click', () => {
+            certImg.src = card.dataset.img || '';
+            certImg.alt = card.dataset.title || 'Sertifikat';
+            certTitle.textContent = card.dataset.title || '';
+            certMeta.textContent = card.dataset.meta || '';
+            if (typeof certModal.showModal === 'function') certModal.showModal();
+        });
+    });
+
+    const closeModal = () => {
+        if (typeof certModal.close === 'function') certModal.close();
     };
 
-    if (certClose) certClose.addEventListener('click', closeCertModal);
-
+    if (certClose) certClose.addEventListener('click', closeModal);
     if (certModal) {
         certModal.addEventListener('click', (e) => {
-            const rect = certModal.getBoundingClientRect();
-            const inside =
-                rect.top <= e.clientY &&
-                e.clientY <= rect.bottom &&
-                rect.left <= e.clientX &&
-                e.clientX <= rect.right;
-            if (!inside) closeCertModal();
+            if (e.target === certModal) closeModal();
         });
     }
 });
