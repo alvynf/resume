@@ -403,7 +403,7 @@ a {
     border: 1px solid rgba(161, 161, 170, 0.35);
 }
 
-/* 3 TEASER FOLDERS (PROPORSIONAL, GAK GEPENG) */
+/* 3 TEASER FOLDERS (PROPORSIONAL & ANIMASI LEBIH KELIHATAN) */
 .teaser-folders {
     margin-top: 3.25rem;
     display: grid;
@@ -456,48 +456,52 @@ a {
 .peek-img,
 .peek-card {
     position: absolute;
-    width: 78%;
-    height: 125px;
-    border-radius: 8px;
-    border: 1px solid var(--border);
+    width: 80%;
+    height: 135px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
     background: #27272a;
     object-fit: cover;
-    transition: transform 0.3s ease;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
 }
 
+/* Posisi awal diam: rapi & sedikit ngintip */
 .i1 {
-    transform: translate(-12px, -8px) rotate(-6deg);
+    transform: translate(-14px, -14px) rotate(-6deg);
 }
 
 .i2 {
-    transform: translate(0, -14px);
+    transform: translate(0, -22px);
     z-index: 2;
 }
 
 .i3 {
-    transform: translate(12px, -6px) rotate(6deg);
+    transform: translate(14px, -12px) rotate(6deg);
 }
 
+/* Saat hover: naik lebih jelas tapi tetap kalem */
 .teaser-folder:hover .i1 {
-    transform: translate(-24px, -42px) rotate(-10deg);
+    transform: translate(-34px, -68px) rotate(-10deg);
 }
 
 .teaser-folder:hover .i2 {
-    transform: translate(0, -54px) rotate(-1deg);
+    transform: translate(0, -82px) rotate(0deg);
 }
 
 .teaser-folder:hover .i3 {
-    transform: translate(24px, -38px) rotate(10deg);
+    transform: translate(34px, -62px) rotate(10deg);
 }
 
 .teaser-folder:hover .peek-card {
-    transform: translateY(-32px);
+    transform: translateY(-48px);
 }
 
+/* Tutup depan folder efek kaca gelap */
 .tf-front {
     position: absolute;
-    inset: 64px 0 0 0;
-    background: rgba(24, 24, 27, 0.92);
+    inset: 68px 0 0 0;
+    background: rgba(20, 20, 23, 0.72);
     backdrop-filter: blur(8px);
     border: 1px solid rgba(255, 255, 255, 0.14);
     border-radius: 18px;
@@ -506,11 +510,12 @@ a {
     justify-content: space-between;
     align-items: flex-end;
     z-index: 4;
-    transition: border-color 0.2s;
+    transition: border-color 0.25s, background 0.25s;
 }
 
 .teaser-folder:hover .tf-front {
     border-color: var(--accent);
+    background: rgba(20, 20, 23, 0.65);
 }
 
 .tf-count {
