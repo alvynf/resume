@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portofolio Alviyanto Nur Fajri (alvynf) — Mahasiswa Informatika UTDI, Network & Software Enthusiast.">
+    <meta name="theme-color" content="#111111">
+    <title>Alviyanto Nur Fajri | Portofolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER & NAVBAR -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="#hero" class="brand-logo">alvynf</a>
+
+            <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu"
+                aria-label="Buka menu navigasi">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Beranda</a></li>
+                    <li><a href="#about" class="nav-link">Tentang</a></li>
+                    <li><a href="#projects" class="nav-link">Proyek</a></li>
+                    <li><a href="#experience" class="nav-link">Pengalaman</a></li>
+                    <li><a href="#contact" class="nav-link nav-cta">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="section hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="hero-eyebrow">Halo, saya</p>
+                    <h1 class="hero-title">Alviyanto <span class="accent">Nur Fajri</span></h1>
+                    <p class="hero-tagline">Informatics Student at UTDI &bull; Network &amp; Software Enthusiast</p>
+                    <p class="hero-desc">
+                        Lulusan TKJ dengan pengalaman praktik lapangan di bidang jaringan &amp; fiber optic, saat ini
+                        menempuh studi S1 Informatika di Universitas Teknologi Digital Indonesia sambil mendalami Java
+                        dan pengembangan web.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+                        <a href="https://github.com/alvynf" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline">GitHub (@alvynf)</a>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <div class="photo-frame">
+                        <img src="assets/foto-profil.jpg" alt="Foto Alviyanto Nur Fajri" class="profile-photo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. TENTANG & KEAHLIAN -->
+        <section id="about" class="section">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Profil</span>
+                    <h2 class="section-title">Tentang &amp; Keahlian</h2>
+                </header>
+
+                <div class="about-grid">
+                    <article class="card">
+                        <h3>Latar Belakang</h3>
+                        <p>
+                            Berawal dari jurusan <strong>Teknik Komputer dan Jaringan (TKJ)</strong> di SMKN 1
+                            Gantiwarno dan pengalaman praktik kerja lapangan di <strong>PT. Searas Citra
+                                Terabit</strong>. Terbiasa menangani instalasi fisik jaringan, penyambungan fiber optic,
+                            serta konfigurasi dasar perangkat jaringan.
+                        </p>
+                        <p class="mt-sm">
+                            Saat ini fokus memperkuat fondasi algoritma, pemrograman berorientasi objek dengan
+                            <strong>Java</strong>, dan teknologi web di <strong>S1 Informatika UTDI</strong>.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Keahlian &amp; Tools</h3>
+                        <div class="skill-group">
+                            <span class="skill-label">Networking</span>
+                            <div class="tags">
+                                <span class="tag tag-accent">Cisco IOS</span>
+                                <span class="tag tag-accent">MikroTik</span>
+                                <span class="tag tag-accent">VLSM / Subnetting</span>
+                                <span class="tag tag-accent">DHCP &amp; LAN</span>
+                                <span class="tag tag-accent">Fiber Optic Splicing</span>
+                                <span class="tag tag-accent">Packet Tracer</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <span class="skill-label">Programming &amp; Tools</span>
+                            <div class="tags">
+                                <span class="tag">Java (JDK)</span>
+                                <span class="tag">Flowgorithm</span>
+                                <span class="tag">HTML &amp; CSS</span>
+                                <span class="tag">Git &amp; GitHub</span>
+                                <span class="tag">VS Code</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PROYEK & STUDI KASUS -->
+        <section id="projects" class="section">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Karya</span>
+                    <h2 class="section-title">Proyek &amp; Studi Kasus</h2>
+                    <p class="section-subtitle">Dokumentasi kerja lapangan, simulasi jaringan, dan latihan pemrograman.
+                    </p>
+                </header>
+
+                <div class="projects-grid">
+                    <article class="card project-card">
+                        <div class="tags">
+                            <span class="tag tag-accent">Fieldwork</span>
+                            <span class="tag">PKL</span>
+                        </div>
+                        <h3>Teknisi Lapangan — PT. Searas Citra Terabit</h3>
+                        <p>
+                            Penarikan dan penyambungan (<em>splicing</em>) kabel fiber optic, instalasi modem,
+                            konfigurasi LAN, serta <em>troubleshooting</em> jaringan untuk kebutuhan operasional.
+                        </p>
+                        <div class="tags card-bottom">
+                            <span class="tag">Fiber Optic</span>
+                            <span class="tag">LAN</span>
+                            <span class="tag">Troubleshooting</span>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="tags">
+                            <span class="tag tag-accent">Networking</span>
+                            <span class="tag">Praktikum</span>
+                        </div>
+                        <h3>Simulasi Topologi &amp; DHCP Server</h3>
+                        <p>
+                            Perancangan dan konfigurasi topologi jaringan pada Cisco Packet Tracer beserta implementasi
+                            layanan DHCP untuk alokasi IP otomatis antar segmen klien.
+                        </p>
+                        <div class="tags card-bottom">
+                            <span class="tag">Cisco IOS</span>
+                            <span class="tag">Packet Tracer</span>
+                            <span class="tag">DHCP</span>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="tags">
+                            <span class="tag tag-accent">Java</span>
+                            <span class="tag">Algoritma</span>
+                        </div>
+                        <h3>Kalkulasi Matriks &amp; CLI Tools</h3>
+                        <p>
+                            Implementasi algoritma perkalian matriks di Java untuk studi kasus harga tiket bioskop serta
+                            kumpulan latihan logika pemrograman di repositori GitHub.
+                        </p>
+                        <a href="https://github.com/alvynf" target="_blank" rel="noopener noreferrer"
+                            class="project-link card-bottom">
+                            Lihat di GitHub &rarr;
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PENGALAMAN & SERTIFIKASI -->
+        <section id="experience" class="section">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Perjalanan</span>
+                    <h2 class="section-title">Pengalaman &amp; Sertifikasi</h2>
+                </header>
+
+                <div class="exp-list">
+                    <article class="card exp-card">
+                        <div class="exp-head">
+                            <h3>Teknisi Lapangan (PKL) — PT. Searas Citra Terabit</h3>
+                            <span class="exp-date">Des 2025 – Mar 2026</span>
+                        </div>
+                        <p>Penarikan dan <em>splicing</em> fiber optic, instalasi modem, konfigurasi LAN, serta
+                            <em>troubleshooting</em>.</p>
+                    </article>
+
+                    <article class="card exp-card">
+                        <div class="exp-head">
+                            <h3>Sekbid Kewirausahaan OSIS</h3>
+                            <span class="exp-date">2 Periode</span>
+                        </div>
+                        <p class="exp-org">SMKN 1 Gantiwarno</p>
+                        <p>Mengkoordinasikan program kewirausahaan sekolah, pengelolaan modal, dan pelaksanaan bazar
+                            tahunan.</p>
+                    </article>
+
+                    <article class="card exp-card">
+                        <div class="exp-head">
+                            <h3>Sekretaris Dewan Ambalan Pramuka</h3>
+                            <span class="exp-date">Masa Bakti SMK</span>
+                        </div>
+                        <p class="exp-org">Gerakan Pramuka — Dewan Ambalan Penegak</p>
+                        <p>Mengelola administrasi surat-menyurat, arsip, proposal kegiatan, serta laporan
+                            pertanggungjawaban (LPJ).</p>
+                    </article>
+                </div>
+
+                <!-- ARSIP SERTIFIKAT (ANIMASI BUKA FOLDER) -->
+                <div class="cert-archive">
+                    <h3 class="archive-title">Arsip Sertifikat</h3>
+                    <p class="archive-subtitle">Klik folder untuk membuka berkas sertifikat.</p>
+
+                    <div class="folders-grid">
+                        <button type="button" class="folder-btn"
+                            data-title="Juara 3 LKS IT Network System Administration"
+                            data-meta="Tingkat Kabupaten Klaten • 2025"
+                            data-desc="Sertifikat penghargaan atas pencapaian Juara 3 pada ajang Lomba Kompetensi Siswa (LKS) bidang IT Network System Administration tahun 2025."
+                            data-img="assets/sertif-lks.jpg" data-status="ready">
+                            <span class="folder-icon" aria-hidden="true">
+                                <span class="folder-tab"></span>
+                                <span class="folder-paper"></span>
+                                <span class="folder-front"></span>
+                            </span>
+                            <span class="folder-name">LKS_2025.pdf</span>
+                            <span class="folder-meta">Juara 3 &bull; Kab. Klaten</span>
+                        </button>
+
+                        <button type="button" class="folder-btn" data-title="Sertifikat OSIS — 2 Periode"
+                            data-meta="SMKN 1 Gantiwarno • Anggota &amp; Sekbid Kewirausahaan"
+                            data-desc="Sertifikat kepengurusan OSIS selama dua periode masa bakti: Periode 1 sebagai Anggota dan Periode 2 sebagai Sekbid Kewirausahaan."
+                            data-imgs="assets/sertif-osis-1.jpg,assets/sertif-osis-2.jpg" data-status="ready">
+                            <span class="folder-icon" aria-hidden="true">
+                                <span class="folder-tab"></span>
+                                <span class="folder-paper"></span>
+                                <span class="folder-front"></span>
+                            </span>
+                            <span class="folder-name">Sertifikat_OSIS</span>
+                            <span class="folder-meta">2 Berkas &bull; 2 Periode</span>
+                        </button>
+
+                        <button type="button" class="folder-btn" data-title="Sertifikat Dewan Ambalan Pramuka"
+                            data-meta="Sekretaris • Masa Bakti SMK"
+                            data-desc="Sertifikat pengabdian sebagai Sekretaris Dewan Ambalan Penegak dalam pengelolaan administrasi dan LPJ kegiatan."
+                            data-img="assets/sertif-pramuka.jpg" data-status="ready">
+                            <span class="folder-icon" aria-hidden="true">
+                                <span class="folder-tab"></span>
+                                <span class="folder-paper"></span>
+                                <span class="folder-front"></span>
+                            </span>
+                            <span class="folder-name">Sertifikat_Pramuka</span>
+                            <span class="folder-meta">Sekretaris Ambalan</span>
+                        </button>
+
+                        <button type="button" class="folder-btn" data-title="Sertifikat PKL — PT. Searas Citra Terabit"
+                            data-meta="Teknisi Lapangan • Des 2025 – Mar 2026"
+                            data-desc="Bukti pelaksanaan praktik kerja lapangan (PKL) meliputi penarikan dan splicing fiber optic, instalasi modem, konfigurasi LAN, serta troubleshooting."
+                            data-img="" data-status="pending">
+                            <span class="folder-icon" aria-hidden="true">
+                                <span class="folder-tab"></span>
+                                <span class="folder-paper"></span>
+                                <span class="folder-front"></span>
+                            </span>
+                            <span class="folder-name">Sertifikat_PKL</span>
+                            <span class="folder-meta status-pending">Menunggu Penerbitan</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. KONTAK -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-box">
+                    <span class="section-tag">Kontak</span>
+                    <h2 class="section-title">Mari Terhubung</h2>
+                    <p class="section-subtitle contact-desc">
+                        Tertarik berdiskusi seputar jaringan, pemrograman Java, atau kolaborasi proyek? Silakan hubungi
+                        melalui saluran di bawah ini.
+                    </p>
+                    <div class="hero-actions contact-actions">
+                        <a href="https://github.com/alvynf" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary">GitHub</a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline">LinkedIn</a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL PRATINJAU SERTIFIKAT -->
+    <dialog id="certModal" class="cert-modal" aria-labelledby="certModalTitle">
+        <div class="modal-header">
+            <div>
+                <h3 id="certModalTitle" class="modal-title">Judul Sertifikat</h3>
+                <p id="certModalMeta" class="modal-meta">Keterangan</p>
+            </div>
+            <button type="button" class="modal-close" id="certModalClose" aria-label="Tutup jendela">&times;</button>
+        </div>
+
+        <div class="modal-body">
+            <div id="certImageWrap" class="cert-image-wrap"></div>
+
+            <div id="certPendingBox" class="cert-pending-box" hidden>
+                <span class="pending-badge">Menunggu Penerbitan</span>
+                <p>Berkas fisik/digital sertifikat sedang dalam proses penerbitan oleh instansi terkait.</p>
+            </div>
+
+            <p id="certModalDesc" class="modal-desc"></p>
+        </div>
+    </dialog>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class
