@@ -32,7 +32,6 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-
 main {
     padding-top: 64px;
 }
@@ -63,7 +62,7 @@ a {
     margin-top: 0.75rem;
 }
 
-/* FIXED NAVBAR (DIJAMIN IKUT TURUN) */
+/* FIXED NAVBAR (100% IKUT TURUN) */
 .site-header {
     position: fixed;
     top: 0;
@@ -467,7 +466,6 @@ a {
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
 }
 
-/* Posisi awal diam: rapi & sedikit ngintip */
 .i1 {
     transform: translate(-14px, -14px) rotate(-6deg);
 }
@@ -481,7 +479,6 @@ a {
     transform: translate(14px, -12px) rotate(6deg);
 }
 
-/* Saat hover: naik lebih jelas tapi tetap kalem */
 .teaser-folder:hover .i1 {
     transform: translate(-34px, -68px) rotate(-10deg);
 }
@@ -498,7 +495,6 @@ a {
     transform: translateY(-48px);
 }
 
-/* Tutup depan folder efek kaca gelap */
 .tf-front {
     position: absolute;
     inset: 68px 0 0 0;
