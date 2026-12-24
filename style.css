@@ -1,7 +1,7 @@
 :root {
     --bg: #0b0b0c;
-    --surface: rgba(24, 24, 27, 0.85);
-    --border: rgba(255, 255, 255, 0.1);
+    --surface: rgba(24, 24, 27, 0.88);
+    --border: rgba(255, 255, 255, 0.11);
     --text: #f5f5f5;
     --muted: #a1a1aa;
     --accent: #facc15;
@@ -20,17 +20,20 @@
 
 html {
     scroll-behavior: smooth;
-    overflow-x: hidden;
 }
 
 body {
     font-family: var(--font-sans);
     background-color: var(--bg);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.04' stroke-width='1.2'%3E%3Cpath d='M-50 120 Q 150 40 300 140 T 650 100'/%3E%3Cpath d='M-50 220 Q 180 130 320 250 T 650 210'/%3E%3Cpath d='M-50 340 Q 140 260 290 360 T 650 320'/%3E%3Cpath d='M-50 460 Q 200 370 350 490 T 650 440'/%3E%3Ccircle cx='470' cy='160' r='90'/%3E%3Ccircle cx='470' cy='160' r='55'/%3E%3Ccircle cx='120' cy='430' r='110'/%3E%3Ccircle cx='120' cy='430' r='70'/%3E%3C/g%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.085' stroke-width='1.1'%3E%3Cpath d='M-20 80 C 80 20, 180 140, 280 90 S 440 40, 540 100'/%3E%3Cpath d='M-20 130 C 90 70, 190 190, 290 140 S 450 90, 540 150'/%3E%3Cpath d='M-20 260 C 100 200, 170 330, 310 270 S 430 220, 540 280'/%3E%3Cpath d='M-20 315 C 110 255, 180 385, 320 325 S 440 275, 540 335'/%3E%3Cpath d='M-20 440 C 120 390, 220 490, 350 430 S 460 390, 540 450'/%3E%3Cpath d='M120 160 C 170 110, 240 130, 250 185 C 260 235, 195 270, 140 245 C 95 225, 80 195, 120 160 Z'/%3E%3Cpath d='M145 178 C 175 150, 215 162, 220 192 C 225 220, 188 240, 156 226 C 132 215, 124 198, 145 178 Z'/%3E%3Cpath d='M360 320 C 410 275, 470 295, 475 350 C 480 400, 415 430, 365 405 C 325 385, 320 355, 360 320 Z'/%3E%3Cpath d='M385 340 C 412 315, 444 328, 448 355 C 452 380, 416 396, 390 382 C 368 370, 364 358, 385 340 Z'/%3E%3C/g%3E%3C/svg%3E");
     color: var(--text);
     line-height: 1.65;
-    overflow-x: hidden;
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
+}
+
+main {
+    padding-top: 64px;
 }
 
 img {
@@ -59,12 +62,14 @@ a {
     margin-top: 0.75rem;
 }
 
-/* STICKY NAVBAR */
+/* FIXED NAVBAR (DIJAMIN IKUT TURUN) */
 .site-header {
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
+    right: 0;
     z-index: 60;
-    background: rgba(11, 11, 12, 0.85);
+    background: rgba(11, 11, 12, 0.88);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
 }
@@ -202,7 +207,7 @@ a {
     border-radius: 10px;
     font-weight: 600;
     font-size: 0.95rem;
-    transition: transform 0.2s, filter 0.2s;
+    transition: transform 0.2s, filter 0.2s, border-color 0.2s;
 }
 
 .btn-primary {
@@ -213,6 +218,17 @@ a {
 .btn-primary:hover {
     transform: translateY(-2px);
     filter: brightness(1.06);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.btn-outline:hover {
+    border-color: var(--accent);
+    color: var(--accent);
 }
 
 .find-me {
@@ -230,6 +246,7 @@ a {
 
 .social-links {
     display: flex;
+    flex-wrap: wrap;
     gap: 0.65rem;
 }
 
@@ -300,6 +317,11 @@ a {
     margin-top: 0.35rem;
 }
 
+.sub-heading {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
 .card {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -326,6 +348,7 @@ a {
 
 .about-grid,
 .edu-stack,
+.honest-grid,
 .projects-grid,
 .exp-list {
     display: grid;
@@ -340,17 +363,59 @@ a {
     margin-bottom: 0.25rem;
 }
 
-/* 3 TEASER FOLDERS */
+.edu-highlight {
+    margin-top: 0.35rem;
+    color: var(--accent) !important;
+    font-weight: 500;
+    font-size: 0.88rem !important;
+}
+
+/* REVIEW JUJUR SKILL */
+.skill-honest-wrap {
+    margin-top: 2.75rem;
+}
+
+.honest-badge {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.22rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.7rem;
+}
+
+.honest-badge.strong {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid rgba(250, 204, 21, 0.35);
+}
+
+.honest-badge.learning {
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.honest-badge.exploring {
+    background: rgba(161, 161, 170, 0.14);
+    color: #d4d4d8;
+    border: 1px solid rgba(161, 161, 170, 0.35);
+}
+
+/* 3 TEASER FOLDERS (PROPORSIONAL, GAK GEPENG) */
 .teaser-folders {
-    margin-top: 3rem;
+    margin-top: 3.25rem;
     display: grid;
     grid-template-columns: 1fr;
-    gap: 1.75rem;
+    gap: 2rem;
 }
 
 .teaser-folder {
     position: relative;
-    height: 170px;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    max-height: 245px;
     background: transparent;
     border: none;
     cursor: pointer;
@@ -360,19 +425,19 @@ a {
 
 .tf-back {
     position: absolute;
-    inset: 14px 0 0 0;
+    inset: 18px 0 0 0;
     background: #141416;
     border: 1px solid var(--border);
-    border-radius: 16px;
+    border-radius: 18px;
 }
 
 .tf-back::before {
     content: '';
     position: absolute;
-    top: -14px;
+    top: -18px;
     left: 0;
-    width: 90px;
-    height: 22px;
+    width: 96px;
+    height: 26px;
     background: #141416;
     border: 1px solid var(--border);
     border-bottom: none;
@@ -381,7 +446,7 @@ a {
 
 .tf-peek {
     position: absolute;
-    inset: 22px 14px 10px 14px;
+    inset: 24px 16px 20px 16px;
     display: flex;
     justify-content: center;
     align-items: flex-end;
@@ -392,7 +457,7 @@ a {
 .peek-card {
     position: absolute;
     width: 78%;
-    height: 100px;
+    height: 125px;
     border-radius: 8px;
     border: 1px solid var(--border);
     background: #27272a;
@@ -401,42 +466,42 @@ a {
 }
 
 .i1 {
-    transform: translate(-10px, -6px) rotate(-6deg);
+    transform: translate(-12px, -8px) rotate(-6deg);
 }
 
 .i2 {
-    transform: translate(0, -10px);
+    transform: translate(0, -14px);
     z-index: 2;
 }
 
 .i3 {
-    transform: translate(10px, -4px) rotate(6deg);
+    transform: translate(12px, -6px) rotate(6deg);
 }
 
 .teaser-folder:hover .i1 {
-    transform: translate(-22px, -38px) rotate(-10deg);
+    transform: translate(-24px, -42px) rotate(-10deg);
 }
 
 .teaser-folder:hover .i2 {
-    transform: translate(0, -48px) rotate(-1deg);
+    transform: translate(0, -54px) rotate(-1deg);
 }
 
 .teaser-folder:hover .i3 {
-    transform: translate(22px, -34px) rotate(10deg);
+    transform: translate(24px, -38px) rotate(10deg);
 }
 
 .teaser-folder:hover .peek-card {
-    transform: translateY(-30px);
+    transform: translateY(-32px);
 }
 
 .tf-front {
     position: absolute;
-    inset: 46px 0 0 0;
-    background: rgba(24, 24, 27, 0.9);
+    inset: 64px 0 0 0;
+    background: rgba(24, 24, 27, 0.92);
     backdrop-filter: blur(8px);
     border: 1px solid rgba(255, 255, 255, 0.14);
-    border-radius: 16px;
-    padding: 1.25rem;
+    border-radius: 18px;
+    padding: 1.4rem;
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
@@ -450,19 +515,19 @@ a {
 
 .tf-count {
     display: block;
-    font-size: 1.65rem;
+    font-size: 1.85rem;
     font-weight: 800;
     line-height: 1.1;
 }
 
 .tf-label {
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     color: var(--muted);
 }
 
 .tf-dots {
     font-size: 0.75rem;
-    padding: 0.35rem 0.65rem;
+    padding: 0.38rem 0.7rem;
     border-radius: 8px;
     border: 1px solid var(--border);
     background: #111;
@@ -476,7 +541,7 @@ a {
     justify-content: center;
     gap: 0.5rem;
     padding: 0.5rem;
-    background: rgba(20, 20, 22, 0.85);
+    background: rgba(20, 20, 22, 0.88);
     border: 1px solid var(--border);
     border-radius: 14px;
     margin-bottom: 2rem;
@@ -633,6 +698,24 @@ a {
     margin-bottom: 0.25rem;
 }
 
+/* KONTAK */
+.contact-box {
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2.75rem 1.25rem;
+}
+
+.contact-desc {
+    max-width: 520px;
+    margin: 0.45rem auto 1.5rem;
+}
+
+.contact-socials {
+    justify-content: center;
+}
+
 /* FULLSCREEN MODAL */
 .cert-modal {
     width: 94%;
@@ -716,6 +799,7 @@ a {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .honest-grid,
     .teaser-folders {
         grid-template-columns: repeat(3, 1fr);
     }
