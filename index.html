@@ -19,7 +19,7 @@
 
 <body>
 
-    <!-- NAVBAR (STICKY KOTAK RAPI) -->
+    <!-- NAVBAR FIXED (100% IKUT TURUN) -->
     <header class="site-header">
         <div class="container navbar">
             <a href="#hero" class="brand-logo">alvynf</a>
@@ -36,6 +36,7 @@
                     <li><a href="#hero" class="nav-link active">Beranda</a></li>
                     <li><a href="#about" class="nav-link">Tentang</a></li>
                     <li><a href="#portfolio" class="nav-link">Portofolio</a></li>
+                    <li><a href="#contact" class="nav-link">Kontak</a></li>
                 </ul>
             </nav>
         </div>
@@ -60,7 +61,6 @@
                         <a href="#portfolio" class="btn btn-primary">Lihat Proyek &rarr;</a>
                     </div>
 
-                    <!-- FIND ME ICONS DI AWAL -->
                     <div class="find-me">
                         <span class="find-me-label">Find me on</span>
                         <div class="social-links">
@@ -99,7 +99,7 @@
             </div>
         </section>
 
-        <!-- 2. ABOUT, PENDIDIKAN & PREVIEW FOLDER -->
+        <!-- 2. ABOUT, PENDIDIKAN, REVIEW SKILL & PREVIEW FOLDER -->
         <section id="about" class="section">
             <div class="container">
                 <header class="section-header">
@@ -131,11 +131,34 @@
                             <div class="edu-meta">SMK</div>
                             <h3>SMKN 1 Gantiwarno</h3>
                             <p>Teknik Komputer dan Jaringan (TKJ)</p>
+                            <p class="edu-highlight">Lulusan Peringkat 1 Prodi TKJ</p>
                         </article>
                     </div>
                 </div>
 
-                <!-- 3 FOLDER TEASER INTERAKTIF -->
+                <!-- REVIEW JUJUR TENTANG SKILL -->
+                <div class="skill-honest-wrap">
+                    <h3 class="sub-heading">Review Jujur Skill</h3>
+                    <div class="honest-grid">
+                        <article class="card honest-card">
+                            <span class="honest-badge strong">Fondasi Kuat</span>
+                            <p>Networking dasar, penarikan &amp; splicing fiber optic, Cisco Packet Tracer (DHCP,
+                                IPv4/IPv6, subnetting), dan logika pemrograman dasar.</p>
+                        </article>
+                        <article class="card honest-card">
+                            <span class="honest-badge learning">Sedang Ditekunin</span>
+                            <p>Java (OOP, array, matriks &amp; CLI) serta alur kerja manajemen kode dengan Git &amp;
+                                GitHub.</p>
+                        </article>
+                        <article class="card honest-card">
+                            <span class="honest-badge exploring">Baru Mulai Meraba</span>
+                            <p>Pengembangan web dengan HTML &amp; CSS (seperti membangun portofolio ini) dan dasar
+                                JavaScript.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 3 FOLDER TEASER PROPORSIONAL -->
                 <div class="teaser-folders">
                     <button type="button" class="teaser-folder" data-target-tab="projects">
                         <div class="tf-back"></div>
@@ -155,12 +178,12 @@
                         <div class="tf-back"></div>
                         <div class="tf-peek">
                             <img src="assets/sertif-lks.jpg" alt="" class="peek-img i1">
-                            <img src="assets/sertif-osis-1.jpg" alt="" class="peek-img i2">
-                            <img src="assets/sertif-pramuka.jpg" alt="" class="peek-img i3">
+                            <img src="assets/sertif-tkj.jpg" alt="" class="peek-img i2">
+                            <img src="assets/sertif-osis-1.jpg" alt="" class="peek-img i3">
                         </div>
                         <div class="tf-front">
                             <div class="tf-info">
-                                <span class="tf-count">5</span>
+                                <span class="tf-count">6</span>
                                 <span class="tf-label">Certificates</span>
                             </div>
                             <span class="tf-dots">&bull;&bull;&bull;</span>
@@ -184,7 +207,7 @@
             </div>
         </section>
 
-        <!-- 3. PORTFOLIO (MODEL TAB SWITCHER) -->
+        <!-- 3. PORTFOLIO (TAB SWITCHER) -->
         <section id="portfolio" class="section">
             <div class="container">
                 <header class="section-header center">
@@ -192,7 +215,6 @@
                     <p class="section-subtitle">Jelajahi proyek, sertifikat, pengalaman, dan tech stack saya.</p>
                 </header>
 
-                <!-- TOMBOL TAB -->
                 <div class="tab-bar" role="tablist" aria-label="Kategori Portofolio">
                     <button type="button" class="tab-btn active" role="tab" aria-selected="true"
                         data-tab="projects">&lt;/&gt; Projects</button>
@@ -246,6 +268,12 @@
                             data-title="Juara 3 LKS IT Network System Administration" data-meta="Kab. Klaten • 2025"
                             data-img="assets/sertif-lks.jpg" data-status="ready">
                             <img src="assets/sertif-lks.jpg" alt="Sertifikat Juara 3 LKS 2025" class="cert-thumb">
+                            <div class="cert-overlay"><span>Lihat sertifikat</span></div>
+                        </button>
+
+                        <button type="button" class="cert-card" data-title="Penghargaan Peringkat 1 Prodi TKJ"
+                            data-meta="SMKN 1 Gantiwarno" data-img="assets/sertif-tkj.jpg" data-status="ready">
+                            <img src="assets/sertif-tkj.jpg" alt="Sertifikat Peringkat 1 Prodi TKJ" class="cert-thumb">
                             <div class="cert-overlay"><span>Lihat sertifikat</span></div>
                         </button>
 
@@ -336,6 +364,28 @@
                                 <span class="tag">VS Code</span>
                             </div>
                         </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. KONTAK -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-box">
+                    <span class="section-tag">Kontak</span>
+                    <h2 class="section-title">Mari Terhubung</h2>
+                    <p class="section-subtitle contact-desc">
+                        Tertarik berdiskusi seputar jaringan, pemrograman Java, atau kolaborasi proyek? Temukan saya di
+                        platform berikut.
+                    </p>
+                    <div class="social-links contact-socials">
+                        <a href="https://github.com/alvynf" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary">GitHub</a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline">LinkedIn</a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline">Instagram</a>
                     </div>
                 </div>
             </div>
