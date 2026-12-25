@@ -48,19 +48,15 @@ document.querySelectorAll(".teaser-folder").forEach((folder) => {
     });
 });
 
-// 4. Modal Fullscreen Sertifikat
+// 4. Modal Fullscreen Sertifikat (Clean Lightbox)
 const certModal = document.getElementById("certModal");
 const certModalImg = document.getElementById("certModalImg");
-const certModalTitle = document.getElementById("certModalTitle");
-const certModalMeta = document.getElementById("certModalMeta");
 const certModalClose = document.getElementById("certModalClose");
 
 document.querySelectorAll(".cert-card[data-img]").forEach((card) => {
     card.addEventListener("click", () => {
         certModalImg.src = card.dataset.img;
         certModalImg.alt = card.dataset.title || "Scan Sertifikat";
-        certModalTitle.textContent = card.dataset.title || "";
-        certModalMeta.textContent = card.dataset.meta || "";
         certModal.showModal();
     });
 });
