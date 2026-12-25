@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
         content="Portofolio Alviyanto Nur Fajri (alvynf) — Mahasiswa Informatika UTDI, Network & Software Enthusiast.">
-    <meta name="theme-color" content="#0B0B0C">
+    <meta name="theme-color" content="#09090b">
     <title>Alviyanto Nur Fajri | Portofolio</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +19,7 @@
 
 <body>
 
-    <!-- NAVBAR FIXED (100% IKUT TURUN) -->
+    <!-- NAVBAR FIXED -->
     <header class="site-header">
         <div class="container navbar">
             <a href="#hero" class="brand-logo">alvynf</a>
@@ -58,14 +58,14 @@
                     </p>
 
                     <div class="hero-actions">
-                        <a href="#portfolio" class="btn btn-primary">Lihat Proyek &rarr;</a>
+                        <a href="#portfolio" class="btn btn-primary">Lihat Portofolio &rarr;</a>
                     </div>
 
                     <div class="find-me">
                         <span class="find-me-label">Find me on</span>
                         <div class="social-links">
                             <a href="https://github.com/alvynf" target="_blank" rel="noopener noreferrer"
-                                class="social-icon" aria-label="GitHub">
+                                class="social-icon" aria-label="GitHub @alvynf">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                                     <path
                                         d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
@@ -99,7 +99,7 @@
             </div>
         </section>
 
-        <!-- 2. ABOUT, PENDIDIKAN, REVIEW SKILL & PREVIEW FOLDER -->
+        <!-- 2. ABOUT, PENDIDIKAN + LOGO, REVIEW SKILL & TEASER FOLDERS -->
         <section id="about" class="section">
             <div class="container">
                 <header class="section-header">
@@ -122,16 +122,23 @@
                     </article>
 
                     <div class="edu-stack">
-                        <article class="card edu-card">
-                            <div class="edu-meta">2026 – Sekarang</div>
-                            <h3>Universitas Teknologi Digital Indonesia</h3>
-                            <p>S1 Informatika &bull; Fakultas Teknologi Informasi</p>
+                        <article class="card edu-card-flex">
+                            <img src="assets/logo-utdi.png" alt="Logo UTDI" class="edu-logo">
+                            <div class="edu-info">
+                                <div class="edu-meta">2026 – Sekarang</div>
+                                <h3>Universitas Teknologi Digital Indonesia</h3>
+                                <p>S1 Informatika &bull; Fakultas Teknologi Informasi</p>
+                            </div>
                         </article>
-                        <article class="card edu-card">
-                            <div class="edu-meta">SMK</div>
-                            <h3>SMKN 1 Gantiwarno</h3>
-                            <p>Teknik Komputer dan Jaringan (TKJ)</p>
-                            <p class="edu-highlight">Lulusan Peringkat 1 Prodi TKJ</p>
+
+                        <article class="card edu-card-flex">
+                            <img src="assets/logo-smk.png" alt="Logo SMKN 1 Gantiwarno" class="edu-logo">
+                            <div class="edu-info">
+                                <div class="edu-meta">SMK</div>
+                                <h3>SMKN 1 Gantiwarno</h3>
+                                <p>Teknik Komputer dan Jaringan (TKJ)</p>
+                                <p class="edu-highlight">Lulusan Peringkat 1 Prodi TKJ</p>
+                            </div>
                         </article>
                     </div>
                 </div>
@@ -158,7 +165,7 @@
                     </div>
                 </div>
 
-                <!-- 3 FOLDER TEASER PROPORSIONAL -->
+                <!-- 3 FOLDER TEASER -->
                 <div class="teaser-folders">
                     <button type="button" class="teaser-folder" data-target-tab="projects">
                         <div class="tf-back"></div>
@@ -167,7 +174,7 @@
                         </div>
                         <div class="tf-front">
                             <div class="tf-info">
-                                <span class="tf-count">3</span>
+                                <span class="tf-count">0</span>
                                 <span class="tf-label">Projects</span>
                             </div>
                             <span class="tf-dots">&bull;&bull;&bull;</span>
@@ -226,38 +233,12 @@
                         Stack</button>
                 </div>
 
-                <!-- PANEL 1: PROJECTS -->
+                <!-- PANEL 1: PROJECTS (DIKOSONGKAN DULU) -->
                 <div class="tab-panel active" id="panel-projects" role="tabpanel">
-                    <div class="projects-grid">
-                        <article class="card project-card">
-                            <div class="tags"><span class="tag tag-accent">Fieldwork</span><span class="tag">PKL</span>
-                            </div>
-                            <h3>Teknisi Lapangan — PT. Searas Citra Terabit</h3>
-                            <p>Penarikan dan penyambungan (<em>splicing</em>) kabel fiber optic, instalasi modem,
-                                konfigurasi LAN, serta <em>troubleshooting</em> jaringan.</p>
-                            <div class="tags card-bottom"><span class="tag">Fiber Optic</span><span
-                                    class="tag">LAN</span><span class="tag">Troubleshooting</span></div>
-                        </article>
-
-                        <article class="card project-card">
-                            <div class="tags"><span class="tag tag-accent">Networking</span><span
-                                    class="tag">Praktikum</span></div>
-                            <h3>Simulasi Topologi &amp; DHCP Server</h3>
-                            <p>Perancangan dan konfigurasi topologi jaringan pada Cisco Packet Tracer beserta layanan
-                                DHCP otomatis antar segmen klien.</p>
-                            <div class="tags card-bottom"><span class="tag">Cisco IOS</span><span class="tag">Packet
-                                    Tracer</span><span class="tag">DHCP</span></div>
-                        </article>
-
-                        <article class="card project-card">
-                            <div class="tags"><span class="tag tag-accent">Java</span><span class="tag">Algoritma</span>
-                            </div>
-                            <h3>Kalkulasi Matriks &amp; CLI Tools</h3>
-                            <p>Implementasi algoritma perkalian matriks di Java untuk studi kasus harga tiket bioskop
-                                serta latihan logika di GitHub.</p>
-                            <a href="https://github.com/alvynf" target="_blank" rel="noopener noreferrer"
-                                class="project-link card-bottom">Lihat di GitHub &rarr;</a>
-                        </article>
+                    <div class="card empty-state">
+                        <span class="tag tag-accent">Segera Hadir</span>
+                        <h3>Belum ada proyek yang dipublikasikan</h3>
+                        <p>Proyek dan dokumentasi teknis sedang dirapikan sebelum ditampilkan di sini.</p>
                     </div>
                 </div>
 
@@ -306,36 +287,54 @@
                     </div>
                 </div>
 
-                <!-- PANEL 3: EXPERIENCE -->
+                <!-- PANEL 3: EXPERIENCE (GRID 3 KOTAK + LOGO BULAT TERABIT) -->
                 <div class="tab-panel" id="panel-experience" role="tabpanel" hidden>
-                    <div class="exp-list">
-                        <article class="card">
-                            <div class="exp-head">
-                                <h3>Teknisi Lapangan (PKL) — PT. Searas Citra Terabit</h3>
-                                <span class="exp-date">Des 2025 – Mar 2026</span>
+                    <div class="projects-grid">
+                        <article class="card project-card">
+                            <div class="card-top-row">
+                                <div class="tags">
+                                    <span class="tag tag-accent">PKL</span>
+                                    <span class="tag">Des 2025 – Mar 2026</span>
+                                </div>
+                                <img src="assets/logo-terabit.png" alt="Logo PT. Searas Citra Terabit"
+                                    class="org-logo-round">
                             </div>
-                            <p>Penarikan dan <em>splicing</em> fiber optic, instalasi modem, konfigurasi LAN, serta
-                                <em>troubleshooting</em>.</p>
+                            <h3>Teknisi Lapangan — PT. Searas Citra Terabit</h3>
+                            <p>Penarikan dan penyambungan (<em>splicing</em>) fiber optic, instalasi modem, konfigurasi
+                                LAN, serta <em>troubleshooting</em>.</p>
+                            <div class="tags card-bottom">
+                                <span class="tag">Fiber Optic</span>
+                                <span class="tag">LAN</span>
+                                <span class="tag">Troubleshooting</span>
+                            </div>
                         </article>
 
-                        <article class="card">
-                            <div class="exp-head">
-                                <h3>Sekbid Kewirausahaan OSIS</h3>
-                                <span class="exp-date">2 Periode</span>
+                        <article class="card project-card">
+                            <div class="tags">
+                                <span class="tag tag-accent">Organisasi</span>
+                                <span class="tag">2 Periode</span>
                             </div>
-                            <p class="exp-org">SMKN 1 Gantiwarno</p>
-                            <p>Mengkoordinasikan program kewirausahaan sekolah, pengelolaan modal, dan pelaksanaan bazar
-                                tahunan.</p>
+                            <h3>Sekbid Kewirausahaan OSIS</h3>
+                            <p><strong>SMKN 1 Gantiwarno</strong> — Mengkoordinasikan program kewirausahaan sekolah,
+                                pengelolaan modal, dan pelaksanaan bazar tahunan.</p>
+                            <div class="tags card-bottom">
+                                <span class="tag">Leadership</span>
+                                <span class="tag">Event</span>
+                            </div>
                         </article>
 
-                        <article class="card">
-                            <div class="exp-head">
-                                <h3>Sekretaris Dewan Ambalan Pramuka</h3>
-                                <span class="exp-date">Masa Bakti SMK</span>
+                        <article class="card project-card">
+                            <div class="tags">
+                                <span class="tag tag-accent">Organisasi</span>
+                                <span class="tag">Masa Bakti SMK</span>
                             </div>
-                            <p class="exp-org">Gerakan Pramuka — Dewan Ambalan Penegak</p>
-                            <p>Mengelola administrasi surat-menyurat, arsip, proposal kegiatan, serta laporan
-                                pertanggungjawaban (LPJ).</p>
+                            <h3>Sekretaris Dewan Ambalan Pramuka</h3>
+                            <p><strong>Dewan Ambalan Penegak</strong> — Mengelola administrasi surat-menyurat, arsip,
+                                proposal kegiatan, serta laporan pertanggungjawaban (LPJ).</p>
+                            <div class="tags card-bottom">
+                                <span class="tag">Administrasi</span>
+                                <span class="tag">Arsip</span>
+                            </div>
                         </article>
                     </div>
                 </div>
@@ -381,11 +380,31 @@
                     </p>
                     <div class="social-links contact-socials">
                         <a href="https://github.com/alvynf" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-primary">GitHub</a>
+                            class="btn btn-primary btn-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                            </svg>
+                            <span>GitHub &bull; @alvynf</span>
+                        </a>
                         <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-outline">LinkedIn</a>
+                            class="btn btn-outline btn-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.53 1.53 0 1 0 0-3.06 1.53 1.53 0 0 0 0 3.06m1.39 9.74V9.93H5.07v8.57h2.78z" />
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
                         <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-outline">Instagram</a>
+                            class="btn btn-outline btn-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                            <span>Instagram &bull; @username</span>
+                        </a>
                     </div>
                 </div>
             </div>
